@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html dir="rtl" lang="en">
+<html dir="rtl" lang="fa">
     <head>
 
         <meta charset="utf-8">
@@ -41,7 +41,8 @@
         <!--Preloader End-->
 
         <!--Navbar Start-->
-        <nav class="navbar navbar-expand-lg navbar-dark">
+        <header>
+        <nav class="navbar navbar-expand-lg navbar-dark" aria-label="ناوبری اصلی">
             <div class="container">
                 <!-- LOGO -->
                 <a class="navbar-brand logo" href="index.html">
@@ -55,18 +56,21 @@
                 </ul>
             </div>
         </nav>
+        </header>
         <!--Navbar End-->
+
+        <main>
 
         <section class="banner-blog">
             <div id="particles-js"></div>
             <!--Banner Caption-->
             <div class="banner-caption text-center">
                 <h1>صفحه پست وبلاگ</h1>
-                <div class="bread-crumb mt-10">
+                <nav class="bread-crumb mt-10" aria-label="مسیر صفحه">
                     <a href="index.html">خانه</a>
                     <a href="blogs-page.html">وبلاگ</a>
-                    <a href="#">صفحه</a>
-                </div>
+                    <a href="#" aria-current="page">صفحه</a>
+                </nav>
             </div>
         </section>
 
@@ -74,19 +78,19 @@
             <div class="container">
                 <div class="row">
                     <!--Blog Content-->
-                    <div class="col-lg-8 offset-lg-2">
+                    <article class="col-lg-8 offset-lg-2">
                         <!--Blog Image-->
-                        <div class="blog-image">
-                            <img src="images/blog/blog-big.jpg" alt="">
-                        </div>
+                        <figure class="blog-image">
+                            <img src="images/blog/blog-big.jpg" alt="تصویر پست وبلاگ">
+                        </figure>
                         <!--Blog Heading-->
-                        <div class="blog-heading">
+                        <header class="blog-heading">
                             <h2>لورم ایپسوم متن ساختگی با تولید سادگی نامفهوم </h2>
                             <div class="blog-meta">
-                                <span class="date">22 مرداد 1400</span>
+                                <span class="date"><time datetime="2021-08-13">22 مرداد 1400</time></span>
                                 <span class="by">توسط نت کپی</span>
                             </div>
-                        </div>
+                        </header>
                         <!--Blog Content-->
                         <div class="blog-content">
                             <p>لورم ایپسوم متن ساختگی با تولید سادگی نامفهوم از صنعت چاپ و با استفاده از طراحان گرافیک است چاپگرها و متون بلکه روزنامه و مجله در ستون و سطرآنچنان که لازم است و برای شرایط فعلی تکنولوژی مورد نیاز و کاربردهای متنوع با هدف بهبود ابزارهای کاربردی می باشد </p>
@@ -95,64 +99,68 @@
                             <blockquote>لورم ایپسوم متن ساختگی با تولید سادگی نامفهوم از صنعت چاپ و با استفاده از طراحان گرافیک است چاپگرها و متون بلکه روزنامه و مجله در ستون و سطرآنچنان که لازم است و برای شرایط فعلی تکنولوژی مورد نیاز </blockquote>
                             <p>لورم ایپسوم متن ساختگی با تولید سادگی نامفهوم از صنعت چاپ و با استفاده از طراحان گرافیک است چاپگرها و متون بلکه روزنامه و مجله در ستون و سطرآنچنان که لازم است و برای شرایط فعلی تکنولوژی مورد نیاز و کاربردهای متنوع با هدف بهبود ابزارهای کاربردی می باشد </p>
                         </div>
-                        <div class="col-md-12">
+                        <section class="col-md-12">
                             <!--Blog Comments-->
                             <h3 class="comment-title">نظرات</h3>
                             <ul class="post-comment">
                                 <li>
-                                    <img src="images/comment-authors/img-1.jpg" alt="">
+                                    <img src="images/comment-authors/img-1.jpg" alt="تصویر آدام همتی">
                                     <div class="comment-info">
-                                        <h3>آدام همتی</h3>
+                                        <h4>آدام همتی</h4>
                                         <a href="#">پاسخ</a>
-                                        <span>22 مرداد 1400 15:40</span>
+                                        <span><time datetime="2021-08-13T15:40">22 مرداد 1400 15:40</time></span>
                                         <p>لورم ایپسوم متن ساختگی با تولید سادگی نامفهوم از صنعت چاپ و با استفاده از طراحان گرافیک است </p>
                                     </div>
                                 </li>
                                 <li>
-                                    <img src="images/comment-authors/img-2.jpg" alt="">
+                                    <img src="images/comment-authors/img-2.jpg" alt="تصویر آدام همتی">
                                     <div class="comment-info">
-                                          <h3>آدام همتی</h3>
+                                          <h4>آدام همتی</h4>
                                           <a href="#">پاسخ</a>
-                                          <span>22 مرداد 1400 15:40</span>
+                                          <span><time datetime="2021-08-13T15:40">22 مرداد 1400 15:40</time></span>
                                         <p>لورم ایپسوم متن ساختگی با تولید سادگی نامفهوم از صنعت چاپ و با استفاده از طراحان گرافیک است </p>
                                     </div>
                                 </li>
                                 <li>
-                                    <img src="images/comment-authors/img-3.jpg" alt="">
+                                    <img src="images/comment-authors/img-3.jpg" alt="تصویر آدام همتی">
                                     <div class="comment-info">
-                                          <h3>آدام همتی</h3>
+                                          <h4>آدام همتی</h4>
                                           <a href="#">پاسخ</a>
-                                          <span>22 مرداد 1400 15:40</span>
+                                          <span><time datetime="2021-08-13T15:40">22 مرداد 1400 15:40</time></span>
                                         <p>لورم ایپسوم متن ساختگی با تولید سادگی نامفهوم از صنعت چاپ و با استفاده از طراحان گرافیک است </p>
                                     </div>
                                 </li>
                             </ul>
-                        </div>
+                        </section>
                         <!--Blog Comment Form-->
                         <form class="col-md-12 contact-form" action="#">
                             <h3 class="comment-title">پاسخ دهید</h3>
                             <div class="row">
                                 <!--Name-->
                                 <div class="col-md-6">
-                                    <input class="form-inpt" type="text" required="required" placeholder="نام">
+                                    <label class="sr-only" for="comment-name">نام</label>
+                                    <input id="comment-name" class="form-inpt" type="text" required="required" placeholder="نام">
                                 </div>
                                 <!--Email-->
                                 <div class="col-md-6">
-                                    <input class="form-inpt" type="text" placeholder="ایمیل" required="required">
+                                    <label class="sr-only" for="comment-email">ایمیل</label>
+                                    <input id="comment-email" class="form-inpt" type="email" placeholder="ایمیل" required="required">
                                 </div>
                                 <!--Message-->
                                 <div class="col-md-12">
-                                    <textarea name="form-message" placeholder="نظر شما" rows="8"></textarea>
+                                    <label class="sr-only" for="comment-message">نظر شما</label>
+                                    <textarea id="comment-message" name="form-message" placeholder="نظر شما" rows="8"></textarea>
                                 </div>
                                 <div class="col-md-12 text-center pt-30">
                                     <input id="submit" class="main-btn" type="submit" value="ارسال نظر">
                                 </div>
                             </div>
                         </form>
-                    </div>
+                    </article>
                 </div>
             </div>
         </section>
+        </main>
 
         <!--Footer Start-->
         <footer class="pt-50 pb-50">
@@ -161,30 +169,30 @@
                     <div class="col-md-3 col-sm-6">
                         <!--Contant Item-->
                         <div class="contact-info">
-                            <h5>نت کپی</h5>
+                            <h2>نت کپی</h2>
                             <p>لورم ایپسوم متن ساختگی </p>
                         </div>
                     </div>
                     <div class="col-md-3 col-sm-6">
                         <!--Contant Item-->
-                        <div class="contact-info">
-                            <h5>تلفن</h5>
-                            <p>(+98) 123 456 7890</p>
-                        </div>
+                        <address class="contact-info">
+                            <h2>تلفن</h2>
+                            <p><a href="tel:+981234567890">(+98) 123 456 7890</a></p>
+                        </address>
                     </div>
                     <div class="col-md-3 col-sm-6">
                         <!--Contant Item-->
-                        <div class="contact-info">
-                            <h5>ایمیل</h5>
-                            <p>info@example.com</p>
-                        </div>
+                        <address class="contact-info">
+                            <h2>ایمیل</h2>
+                            <p><a href="mailto:info@example.com">info@example.com</a></p>
+                        </address>
                     </div>
                     <div class="col-md-3 col-sm-6">
                         <!--Contant Item-->
-                        <div class="contact-info">
-                            <h5>آدرس</h5>
+                        <address class="contact-info">
+                            <h2>آدرس</h2>
                             <p>ایران،تهران،برج میلاد</p>
-                        </div>
+                        </address>
                     </div>
                 </div>
                 <div class="row text-center">

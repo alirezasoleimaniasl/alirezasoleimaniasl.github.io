@@ -351,14 +351,14 @@ span {
     margin-bottom: 50px;
 }
 
-.heading h6 {
+.heading h2 {
     font-size: 16px;
     font-weight: 500;
     margin-bottom: 10px;
     text-transform: uppercase;
 }
 
-.heading h2 {
+.heading h3 {
     font-size: 32px;
     font-weight: 600;
     text-transform: uppercase;
@@ -1037,9 +1037,12 @@ section.services .service-item:hover .icon {
     border-bottom: 3px solid #fff;
 }
 
-.stats .single-stat h2 {
+.stats .single-stat h2,
+.stats .single-stat .counter {
+    display: block;
     color: #fff;
     font-weight: 800;
+    font-size: 2rem;
 }
 
 .stats .single-stat p {
@@ -1127,7 +1130,7 @@ section.portfolio .portfolio-items .item .item-content .item-overlay {
     text-align: center;
 }
 
-section.portfolio .portfolio-items .item .item-content .item-overlay h6 {
+section.portfolio .portfolio-items .item .item-content .item-overlay h4 {
     text-transform: uppercase;
     -webkit-transform: translateY(-10px);
     -ms-transform: translateY(-10px);
@@ -1169,7 +1172,7 @@ section.portfolio .portfolio-items .item .item-content .item-overlay .icons .ico
     box-shadow: 0 0 10px rgba(0, 0, 0, 0.45);
 }
 
-section.portfolio .portfolio-items .item .item-content:hover .item-overlay h6,
+section.portfolio .portfolio-items .item .item-content:hover .item-overlay h4,
 section.portfolio .portfolio-items .item .item-content:hover .item-overlay .icons .icon {
     -webkit-transform: translateY(0);
     -ms-transform: translateY(0);
@@ -1213,7 +1216,9 @@ section.portfolio .portfolio-items .item .item-content:hover .item-overlay .icon
     background: #fff;
 }
 
-.blogs .blog-item .blog-content h3 {
+.blogs .blog-item .blog-content h3,
+.blogs .blog-item .blog-content h4,
+.blogs .blog-item .blog-content h2 {
     font-size: 20px;
     font-weight: 600;
     color: #222;
@@ -1293,7 +1298,7 @@ section.portfolio .portfolio-items .item .item-content:hover .item-overlay .icon
     color: #fff;
 }
 
-.testimonials .testimonial-item h5 {
+.testimonials .testimonial-item h3 {
     font-size: 24px;
     font-weight: 600;
     margin: 20px 0 5px;
@@ -1397,7 +1402,7 @@ footer {
     background: #222;
 }
 
-footer .contact-info h5 {
+footer .contact-info h2 {
     color: #fff;
     font-size: 16px;
     font-weight: 700;
@@ -1504,7 +1509,7 @@ section.banner-blog .banner-caption h1 {
     margin-top: 10px;
 }
 
-.blog-detail ul.post-comment li .comment-info h3 {
+.blog-detail ul.post-comment li .comment-info h4 {
     float: left;
     font-size: 16px;
     font-weight: 700;
@@ -1614,4 +1619,26 @@ section.banner-blog .banner-caption h1 {
  
  .owl-carousel{
     direction: ltr !important;
+   }
+
+   /* Semantic elements: reset default margins so layouts match divs */
+   figure.blog-img,
+   figure.blog-image,
+   figure.about-img,
+   figure.author-img {
+       margin: 0;
+   }
+
+   address.contact-info {
+       margin-bottom: 0;
+       font-style: normal;
+   }
+
+   footer .contact-info a {
+       color: #fff;
+       text-decoration: none;
+   }
+
+   footer .contact-info a:hover {
+       text-decoration: underline;
    }
