@@ -1413,6 +1413,10 @@ footer .contact-info p {
     font-size: 14px;
 }
 
+footer .contact-info .phone-number {
+    direction: ltr;
+}
+
 footer hr {
     border-color: #333;
 }
